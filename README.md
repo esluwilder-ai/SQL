@@ -60,8 +60,8 @@ ds_project/
 ## Installation
 
 ```bash
-git clone https://github.com/wilder-espinoza-luna/ds_project.git
-cd ds_project
+git clone https://github.com/esluwilder-ai/SQL.git
+cd SQL
 
 python -m venv .venv
 source .venv/bin/activate        # Linux / macOS
