@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (do not commit raw or processed data)
+data/raw/
+data/processed/
+*.parquet
+*.pickle
+*.pkl
+*.csv
+
+# Trained models
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# MLflow
+mlruns/
+reports/mlruns/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing and coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Logs
+*.log
+logs/
